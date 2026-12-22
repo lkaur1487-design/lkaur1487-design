@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Lovepreet Kaur! 👋
 
-<!--
-**lkaur1487-design/lkaur1487-design** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Computer Science Engineering Student
 
-Here are some ideas to get you started:
+💻 Aspiring Software Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently learning Web Development,
+Java and Data Structures & Algorithms.
+
+## Technical Skills
+- HTML
+- CSS
+- JavaScript
+- Java
+- Python
+- DBMS
+- SQL
+- Git & GitHub
+
+## My Goals
+- Improve problem-solving skills
+- Build real-world projects
+- Learn new technologies
+- Prepare for software developer placements
+
+## Connect With Me
+- GitHub: https://github.com/lkaur1487-design
+
+Thanks for visiting my profile! 😊
+
+
